@@ -1,2 +1,12 @@
-# CodeAlpha_sentiment
-This task is part of a larger Data Analytics project. The full pipeline, including data cleaning and visualization, can be found in my main portfolio repository at : https://github.com/Demon-king227/DataAnalytics_CA.git
+# Task 4: Sentiment Analysis
+This project implements Natural Language Processing (NLP) to classify news sentiment.
+
+## Objective
+To understand public opinion trends through sentiment patterns (Positive, Negative, Neutral).
+
+## Tools Used
+- TextBlob (NLP Library)
+
+## Impact & Business Value
+- **Sentiment Classification**: Categorized headlines based on polarity scores.
+- **Strategic Insight**: Provides a basis for understanding how news topics resonate emotionally with audiences, which is critical for content strategy and social insight.
